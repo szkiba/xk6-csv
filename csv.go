@@ -29,7 +29,7 @@ import (
 	"io"
 	"strings"
 
-	"go.k6.io/k6/js/modules"
+	"go.k6.io/k6/v2/js/modules"
 )
 
 // Register the extensions on module initialization.

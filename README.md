@@ -2,9 +2,9 @@
 
 A k6 extension enables k6 tests to comfortably parse CSV values.
 
-The underlying implementation is https://github.com/gocarina/gocsv
+The underlying implementation uses Go’s `encoding/csv` package.
 
-Built for [k6](https://go.k6.io/k6) using [xk6](https://github.com/grafana/xk6).
+Built for [k6 v2](https://grafana.com/docs/k6/latest/) using [xk6](https://github.com/grafana/xk6).
 
 ## Usage
 
@@ -30,7 +30,7 @@ For complete API documentation click [here](docs/README.md)!
 
 To build a `k6` binary with this extension, first ensure you have the prerequisites:
 
-- [Go toolchain](https://go101.org/article/go-toolchain.html)
+- [Go toolchain](https://go.dev/doc/install) (1.25 or newer)
 - Git
 
 Then:
@@ -42,5 +42,5 @@ Then:
 
 2. Build the binary:
   ```bash
-  $ xk6 build --with github.com/szkiba/xk6-csv@latest
+  $ xk6 build v2.0.0 --with github.com/szkiba/xk6-csv=.
   ```
